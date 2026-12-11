@@ -1,0 +1,6 @@
+# WizeLabs Health - https://docsuren.github.io/
+# This file covers the whole site, including all eight tool websites.
+User-agent: *
+Allow: /
+
+Sitemap: https://docsuren.github.io/sitemap.xml

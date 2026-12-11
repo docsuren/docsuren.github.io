@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WizeLabs Health | Free tools for medical research and public health</title>
+<meta name="claude:search" content="Home page of WizeLabs Health, a not-for-profit initiative that brings together eight free tools for medical research, surveys and exams, statistics, qualitative analysis, public health calculations, nutrition, OSCE examinations and family budgeting. Visitors browse the tools on a route-map illustration, filter them by audience or task, and follow links to each tool's own website. It also lists official research resources and a calendar of public health observances. A portal or landing page for a suite of academic web apps.">
+<meta name="description" content="Free, referenced tools for medical research and public health: sample size, surveys and exams, statistics, qualitative analysis, public health calculators, nutrition and OSCE. A not-for-profit WizeLabs initiative.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://docsuren.github.io/">
+<meta name="author" content="Dr Surendran Venkataraman and Dr Angusubalakshmi Rajasivachalam">
+<meta name="theme-color" content="#0a4a5c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WizeLabs Health">
+<meta property="og:title" content="WizeLabs Health: free tools for medical research and public health">
+<meta property="og:description" content="Eight free, referenced tools for researchers, medical students, postgraduates and public health professionals. A not-for-profit initiative.">
+<meta property="og:url" content="https://docsuren.github.io/">
+<meta property="og:image" content="https://docsuren.github.io/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WizeLabs Health: eight free tools for medical research and public health">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WizeLabs Health: free tools for medical research and public health">
+<meta name="twitter:description" content="Eight free, referenced tools for researchers, students and public health professionals.">
+<meta name="twitter:image" content="https://docsuren.github.io/social-preview.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lexend:wght@500;600;700&display=swap">
+<style>
+/* VOICE  calm academic occasion: a not-for-profit home for eight research tools
+   IDEA   the WizeLabs mark itself: its W line becomes a route map, each node a tool
+   PICTURE the W route drawn large across the hero, eight coloured stations, each a link
+   COLOUR deep teal band and white page; the mark's node colours mark each tool
+   TYPE   Lexend for headings, Figtree for text (as in the tools)
+   LAYOUT title across the top, route full width beneath; cards in three columns, one on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c171b);--ink:light-dark(#0f2a33,#e3eef1);--soft:light-dark(#4a6670,#9db7bf);--line:light-dark(#d9e5e8,#23363c);--card:light-dark(#f4f8f9,#122126);--teal:#0b6e8a;--deep:light-dark(#0a4a5c,#07313d);--link:light-dark(#0b6e8a,#6cc6dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,Figtree,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px)}h3{font-size:19px}
+a{color:var(--link)}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:66ch;margin:10px 0 0;font-size:17px}
+:focus-visible{outline:3px solid #d9a92b;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://docsuren.github.io/#org",
+   "name": "WizeLabs Health",
+   "alternateName": "WizeLabs",
+   "url": "https://docsuren.github.io/",
+   "logo": "https://docsuren.github.io/apple-touch-icon.png",
+   "email": "doctsuren@gmail.com",
+   "description": "A not-for-profit initiative offering free, referenced tools for medical research, public health and medical education.",
+   "founder": [
+    {
+     "@type": "Person",
+     "name": "Dr Surendran Venkataraman"
+    },
+    {
+     "@type": "Person",
+     "name": "Dr Angusubalakshmi Rajasivachalam"
+    }
+   ],
+   "areaServed": "IN",
+   "knowsAbout": [
+    "Medical research",
+    "Biostatistics",
+    "Sample size",
+    "Qualitative research",
+    "Public health",
+    "Community Medicine",
+    "Nutrition",
+    "Medical education"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://docsuren.github.io/#site",
+   "name": "WizeLabs Health",
+   "url": "https://docsuren.github.io/",
+   "inLanguage": "en-IN",
+   "publisher": {
+    "@id": "https://docsuren.github.io/#org"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "name": "WizeLabs tools",
+   "numberOfItems": 8,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Samplewize",
+      "url": "https://docsuren.github.io/samplewize/",
+      "description": "Sample size calculator for medical research: 32 study designs, 111 methods, sampling and randomisation tools, referenced write-ups.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Quizwize",
+      "url": "https://docsuren.github.io/quizwize/",
+      "description": "Surveys, quizzes and exams for medicine and public health, with 29 question types, item analysis and live classroom quizzes.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Statwize",
+      "url": "https://docsuren.github.io/statwize/",
+      "description": "Statistics for medical research: choose the right test, check assumptions, run 47 analyses and report results.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Qualwize",
+      "url": "https://docsuren.github.io/qualwize/",
+      "description": "Qualitative data analysis: code transcripts, photos, audio and video, build themes, free listing and pile sorting.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "PHC Essentials",
+      "url": "https://docsuren.github.io/phc-essentials/",
+      "description": "Public health calculators: socio-economic scales, BMI, child growth Z-scores and functional scales, with interpretation.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Nutriwize",
+      "url": "https://docsuren.github.io/nutriwize/",
+      "description": "Nutrition assessment and diet planning with Indian and Tamil foods, ICMR-NIN 2020 requirements and 7-day diet charts.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "OSCEwize",
+      "url": "https://docsuren.github.io/oscewize/",
+      "description": "222 OSCE and OSPE stations in Community Medicine for MBBS and MD, with marking checklists and a mock circuit timer.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Financewize",
+      "url": "https://docsuren.github.io/financewize/",
+      "description": "Family income and expense tracker that keeps money data on the device.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser, Android",
+      "isAccessibleForFree": true,
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "INR"
+      },
+      "publisher": {
+       "@id": "https://docsuren.github.io/#org"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-right:auto}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font:600 18px Lexend,sans-serif;display:block;line-height:1.1}
+.brand small{font-size:13px;opacity:.8}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px}
+.nav a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:760px){.nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.nav a{flex:none;padding:8px 10px}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#home" aria-label="WizeLabs Health home">
+   <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#0b6e8a" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><polyline points="20,32 35,70 50,42 65,70 80,32" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="32" r="7" fill="#2a9758" stroke="#fff" stroke-width="3"/><circle cx="35" cy="70" r="7" fill="#d9a92b" stroke="#fff" stroke-width="3"/><circle cx="50" cy="42" r="12" fill="#fff"/><rect x="43" y="39.6" width="14" height="4.8" rx="1.6" fill="#1f7a46"/><rect x="47.6" y="35" width="4.8" height="14" rx="1.6" fill="#1f7a46"/><circle cx="65" cy="70" r="7" fill="#e2762a" stroke="#fff" stroke-width="3"/><circle cx="80" cy="32" r="7" fill="#cf3d2e" stroke="#fff" stroke-width="3"/></svg>
+   <span><b>WizeLabs Health</b><small>A not-for-profit initiative</small></span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+   <a href="#tools">Tools</a><a href="#tasks">Find by task</a><a href="#essentials">Research essentials</a><a href="#calendar">Public health now</a><a href="#about">About</a>
+  </nav>
+ </div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:28px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);max-width:20ch}
+.hero .lede{color:#cfe6ec;max-width:62ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.solid{background:#fff;color:#0a4a5c}
+.btn.ghost{color:#fff;border:2px solid rgba(255,255,255,.5)}
+.btn:hover{transform:translateY(-1px)}
+.route{position:relative;height:330px;margin-top:18px}
+.route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.route a text{fill:#fff;font:600 15px Figtree,sans-serif}
+.route a .sub{fill:#bcdbe3;font:500 13px Figtree,sans-serif}
+.route a:hover circle.n,.route a:focus circle.n{stroke-width:6}
+.route .rail{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.pledge{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.18)}
+@media(max-width:860px) and (min-width:480px){.pledge{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
+.pledge li{display:flex;justify-content:space-between;gap:14px;padding:12px 2px;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;color:#cfe6ec;text-align:right}
+.pledge b{color:#fff;font-size:16px;text-align:left}
+</style>
+<section class="band hero" id="home">
+ <div class="wrap">
+  <div class="hgrid"><div>
+  <h1>Free tools for medical research and public health</h1>
+  <p class="lede">WizeLabs Health is a not-for-profit initiative that puts eight referenced tools in one place, for researchers, medical students, postgraduates, faculty and public health professionals. Choose a station on the route to open its website.</p>
+  <div class="cta"><a class="btn solid" href="#tools">Browse the eight tools</a><a class="btn ghost" href="#essentials">Research essentials</a></div>
+  </div>
+  <ul class="pledge">
+   <li><b>Free to use</b>No fees, no sign-up</li>
+   <li><b>No advertising</b>Nothing to buy, no ads</li>
+   <li><b>On your device</b>Calculations run in your browser</li>
+   <li><b>Referenced</b>Methods cite their sources</li>
+   <li><b>Indian context</b>National guidelines and data</li>
+  </ul></div>
+  <div class="route" id="route" role="navigation" aria-label="Route map of the eight WizeLabs tools"><svg id="routeSvg"></svg></div>
+ </div>
+</section>
+
+<style>
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Figtree,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.search{flex:1 1 220px;max-width:340px;min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;font:16px Figtree,sans-serif;background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(min-width:1001px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}.tool{grid-column:span 2}.tool:last-child:nth-child(3n+2),.tool:nth-last-child(2):nth-child(3n+1){grid-column:span 3}.tool:last-child:nth-child(3n+1){grid-column:1/-1}.tool:last-child:nth-child(3n+1) ul{columns:2;column-gap:32px}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px) and (min-width:641px){.tool:last-child:nth-child(2n+1){grid-column:1/-1}.tool:last-child:nth-child(2n+1) ul{columns:2;column-gap:32px}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+.tool{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;scroll-margin-top:84px}
+.tool:target{outline:3px solid var(--c)}
+.thead{display:flex;gap:14px;align-items:center}
+.dot{flex:none;width:52px;height:52px;border-radius:14px;background:var(--c);display:grid;place-items:center}
+.dot svg{width:30px;height:30px}
+.stage{font-size:13px;font-weight:700;color:var(--soft)}
+.tool h3{font-size:22px}
+.tag{margin:12px 0 4px;font-weight:600}
+.tool ul{margin:6px 0 14px;padding-left:20px;color:var(--soft);font-size:15px}
+.tool li{margin:4px 0}
+.aud{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.aud span{font-size:13px;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink)}
+.open{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.open small{color:var(--soft);font-size:13px}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--c);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.go.dark{color:#1d1600}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:12px;color:var(--soft)}
+</style>
+<section class="band" id="tools">
+ <div class="wrap">
+  <h2>Eight tools, one research journey</h2>
+  <p class="lede">From planning a study to teaching its methods, each tool covers one step. Every tool opens in its own website and can also be installed as an Android app from there.</p>
+  <div class="bar">
+   <div class="chips" id="aud" role="group" aria-label="Show tools for"><button class="chip" type="button" data-a="any" aria-pressed="true">All tools</button><button class="chip" type="button" data-a="res" aria-pressed="false">Researchers and PhD scholars</button><button class="chip" type="button" data-a="pg" aria-pressed="false">Postgraduates</button><button class="chip" type="button" data-a="ug" aria-pressed="false">MBBS students</button><button class="chip" type="button" data-a="fac" aria-pressed="false">Faculty and examiners</button><button class="chip" type="button" data-a="hp" aria-pressed="false">Health professionals</button></div>
+   <input class="search" id="q" type="search" placeholder="Search tools, e.g. regression" aria-label="Search tools">
+  </div>
+  <div class="grid" id="grid"><article class="tool" id="t-samplewize" style="--c:#2a9758">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 22h16M10 22V12M16 22V7M22 22V15" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Plan the study</div><h3>Samplewize</h3></div></div>
+  <p class="tag">Sample size for medical research</p>
+  <ul><li>32 study designs and 111 calculation methods, each with its published source</li><li>Adjusts for finite population, design effect, non-compliance and loss to follow-up</li><li>Writes a referenced sample size paragraph and protocol section as Word and PDF files</li><li>Power analysis, sampling and randomisation tools, and 205 referenced definitions</li></ul>
+  <div class="aud"><span>Researchers</span><span>Postgraduates</span><span>Faculty</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/samplewize/" target="_blank" rel="noopener">Open Samplewize</a></div>
+ </article><article class="tool" id="t-quizwize" style="--c:#6b4fbb">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 12a4 4 0 1 1 5.5 3.7c-1 .5-1.5 1.2-1.5 2.3M16 23v.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Collect and examine</div><h3>Quizwize</h3></div></div>
+  <p class="tag">Surveys, quizzes and exams</p>
+  <ul><li>Surveys, quizzes and exams with 29 question types, including Likert grids, match-the-following, assertion–reason and image spotters</li><li>Responses saved in your own Google Sheet, with exams for 500 to 1,000 candidates, time limits and negative marking</li><li>Item analysis: difficulty, discrimination, distractor analysis, and KR-20 or alpha</li><li>Live classroom quizzes with a PIN, QR code and leaderboard, and a second language such as Tamil for each item</li></ul>
+  <div class="aud"><span>Faculty</span><span>Researchers</span><span>Postgraduates</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/quizwize/" target="_blank" rel="noopener">Open Quizwize</a></div>
+ </article><article class="tool" id="t-statwize" style="--c:#0b6e8a">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24c4-14 7-16 10-16s6 2 10 16M6 24h20" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Analyse the data</div><h3>Statwize</h3></div></div>
+  <p class="tag">Statistics for medical research</p>
+  <ul><li>Chooses the right test, checks its assumptions and reports it in publishable form</li><li>A jamovi-style workspace: open CSV or Excel files, run 47 analyses in 11 menus, draw 20 chart types</li><li>Data-entry forms in the style of Epicollect5, linked to an analysis plan</li><li>Results checked against SciPy, statsmodels, lifelines and pingouin</li></ul>
+  <div class="aud"><span>Researchers</span><span>Postgraduates</span><span>Faculty</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/statwize/" target="_blank" rel="noopener">Open Statwize</a></div>
+ </article><article class="tool" id="t-qualwize" style="--c:#b8457a">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18v11H14l-5 4v-4H7z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Interpret meaning</div><h3>Qualwize</h3></div></div>
+  <p class="tag">Qualitative data analysis</p>
+  <ul><li>Code interview and focus-group transcripts, photos, audio and video</li><li>Codebook, themes and queries, with Word reports that follow COREQ</li><li>Free listing and pile sorting built in</li><li>Optional built-in AI assistant; works offline after the first visit</li></ul>
+  <div class="aud"><span>Researchers</span><span>Postgraduates</span><span>Faculty</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/qualwize/" target="_blank" rel="noopener">Open Qualwize</a></div>
+ </article><article class="tool" id="t-phc" style="--c:#cf3d2e">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 6h14v20H9zM12 10h8M12 15h2M18 15h2M12 20h2M18 20h2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Work in the field</div><h3>PHC Essentials</h3></div></div>
+  <p class="tag">Public health calculators: The Essentials</p>
+  <ul><li>Socio-economic class by the modified Kuppuswamy and B. G. Prasad scales, updated with CPI-IW</li><li>BMI and waist by WHO, Asia-Pacific and Indian 2025 criteria</li><li>Child growth Z-scores by WHO standards, and functional scales such as the Barthel Index</li><li>Each result with its formula, worked steps, interpretation and references</li></ul>
+  <div class="aud"><span>MBBS students</span><span>Health professionals</span><span>Postgraduates</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/phc-essentials/" target="_blank" rel="noopener">Open PHC Essentials</a></div>
+ </article><article class="tool" id="t-nutriwize" style="--c:#d9a92b">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 25c-6 0-9-5-9-10 0-4 3-6 6-6 1.5 0 2.5.5 3 1 .5-.5 1.5-1 3-1 3 0 6 2 6 6 0 5-3 10-9 10zM16 10c0-3 2-5 4-5" fill="none" stroke="#1d1600" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Assess nutrition</div><h3>Nutriwize</h3></div></div>
+  <p class="tag">Nutrition assessment and diet planning</p>
+  <ul><li>Calories and nutrients of Tamil, South Indian and Indian foods, from IFCT 2017, INDB and USDA</li><li>Energy, protein and nutrient requirements by ICMR-NIN 2020</li><li>24-hour intake assessment against each person's target</li><li>7-day diet charts for life stages and conditions such as diabetes, TB, CKD and anaemia, with Tamil meal plans</li></ul>
+  <div class="aud"><span>Health professionals</span><span>Researchers</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go dark" href="https://docsuren.github.io/nutriwize/" target="_blank" rel="noopener">Open Nutriwize</a></div>
+ </article><article class="tool" id="t-oscewize" style="--c:#16426F">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 7h12v19H10zM13 12l2 2 4-4M13 19h6M13 22h4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Teach and assess</div><h3>OSCEwize</h3></div></div>
+  <p class="tag">OSCE and OSPE stations in Community Medicine</p>
+  <ul><li>222 OSCE and OSPE stations for MBBS and MD Community Medicine</li><li>Aligned to the NMC competency-based curricula</li><li>Step-by-step marking checklists and how-to notes</li><li>Calculators, practice datasets, definitions and a mock circuit timer</li></ul>
+  <div class="aud"><span>MBBS students</span><span>Postgraduates</span><span>Faculty</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/oscewize/" target="_blank" rel="noopener">Open OSCEwize</a></div>
+ </article><article class="tool" id="t-financewize" style="--c:#e2762a">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 11h20v13H6zM6 15h20M20 19h3M10 8h12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><div><div class="stage">Beyond research</div><h3>Financewize</h3></div></div>
+  <p class="tag">Family income and expense tracker</p>
+  <ul><li>Track income and spending for several family members and income sources</li><li>Ready-made and custom categories, with monthly and yearly patterns</li><li>A built-in assistant that needs no outside connection</li><li>Money data stay only on your device; notes on government-backed savings schemes with official links</li></ul>
+  <div class="aud"><span>Everyone</span></div>
+  <div class="open"><small>Website and Android app</small><a class="go" href="https://docsuren.github.io/financewize/" target="_blank" rel="noopener">Open Financewize</a></div>
+ </article></div>
+ </div>
+</section>
+
+<style>
+.tasks{background:var(--card);border-block:1px solid var(--line)}
+.tlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin-top:22px}
+@media(max-width:700px){.tlist{grid-template-columns:minmax(0,1fr)}}
+.tlist a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.tlist a:hover span{text-decoration:underline}
+.tlist em{font-style:normal;font-weight:700;font-size:14px;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.tlist em i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block}
+</style>
+<section class="band tasks" id="tasks">
+ <div class="wrap">
+  <h2>Start from what you need to do</h2>
+  <p class="lede">Pick a task to jump to the tool that does it.</p>
+  <div class="tlist" id="tlist"><a href="#t-samplewize" data-t="samplewize" style="--c:#2a9758"><span>Calculate the sample size for my protocol</span><em><i></i>Samplewize</em></a><a href="#t-samplewize" data-t="samplewize" style="--c:#2a9758"><span>Plan sampling or make a randomisation list</span><em><i></i>Samplewize</em></a><a href="#t-quizwize" data-t="quizwize" style="--c:#6b4fbb"><span>Run a survey or KAP questionnaire online</span><em><i></i>Quizwize</em></a><a href="#t-quizwize" data-t="quizwize" style="--c:#6b4fbb"><span>Hold a timed MCQ exam or a live class quiz</span><em><i></i>Quizwize</em></a><a href="#t-statwize" data-t="statwize" style="--c:#0b6e8a"><span>Choose and run the right statistical test</span><em><i></i>Statwize</em></a><a href="#t-statwize" data-t="statwize" style="--c:#0b6e8a"><span>Build a data-entry form for my study</span><em><i></i>Statwize</em></a><a href="#t-statwize" data-t="statwize" style="--c:#0b6e8a"><span>Run a regression, survival or meta-analysis</span><em><i></i>Statwize</em></a><a href="#t-qualwize" data-t="qualwize" style="--c:#b8457a"><span>Code interview or focus-group transcripts</span><em><i></i>Qualwize</em></a><a href="#t-qualwize" data-t="qualwize" style="--c:#b8457a"><span>Do free listing or pile sorting</span><em><i></i>Qualwize</em></a><a href="#t-phc" data-t="phc" style="--c:#cf3d2e"><span>Find a family's socio-economic class</span><em><i></i>PHC Essentials</em></a><a href="#t-phc" data-t="phc" style="--c:#cf3d2e"><span>Classify BMI or a child's growth</span><em><i></i>PHC Essentials</em></a><a href="#t-nutriwize" data-t="nutriwize" style="--c:#d9a92b"><span>Estimate calories and prepare a diet chart</span><em><i></i>Nutriwize</em></a><a href="#t-oscewize" data-t="oscewize" style="--c:#16426F"><span>Prepare for, or set, an OSCE or OSPE</span><em><i></i>OSCEwize</em></a><a href="#t-financewize" data-t="financewize" style="--c:#e2762a"><span>Keep the household budget</span><em><i></i>Financewize</em></a></div>
+ </div>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px}
+@media(max-width:1000px){.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.res{grid-template-columns:minmax(0,1fr)}}
+.res section{border-top:4px solid var(--c);padding-top:14px}
+.res h3{margin-bottom:6px}
+.res a{display:block;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
+.res a span{display:block;color:var(--soft);font-weight:400;font-size:14px}
+.note{color:var(--soft);font-size:14px;margin-top:18px}
+</style>
+<section class="band" id="essentials">
+ <div class="wrap">
+  <h2>Research essentials from official sources</h2>
+  <p class="lede">The guidelines, registries and data sets that most medical theses, protocols and papers rely on. Every link goes to the issuing body.</p>
+  <div class="res" id="res"><section style="--c:#0b6e8a"><h3>Write and report</h3><a href="https://www.equator-network.org/" target="_blank" rel="noopener">EQUATOR Network<span>Library of reporting guidelines</span></a><a href="https://www.equator-network.org/reporting-guidelines/" target="_blank" rel="noopener">Reporting guidelines by study type<span>CONSORT, STROBE, PRISMA, STARD, COREQ and more</span></a><a href="https://www.icmje.org/recommendations/" target="_blank" rel="noopener">ICMJE Recommendations<span>Authorship, conduct and publication standards</span></a></section><section style="--c:#cf3d2e"><h3>Ethics and registration</h3><a href="https://ethics.ncdirindia.org/" target="_blank" rel="noopener">ICMR Bioethics Unit<span>National Ethical Guidelines for Biomedical and Health Research, 2017</span></a><a href="https://ctri.nic.in/" target="_blank" rel="noopener">Clinical Trials Registry – India<span>Prospective registration of trials</span></a><a href="https://www.nmc.org.in/" target="_blank" rel="noopener">National Medical Commission<span>Curricula, regulations and notices</span></a></section><section style="--c:#2a9758"><h3>Find the evidence</h3><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed<span>Biomedical literature from the US National Library of Medicine</span></a><a href="https://www.cochranelibrary.com/" target="_blank" rel="noopener">Cochrane Library<span>Systematic reviews and trials</span></a><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">Shodhganga<span>Indian theses and dissertations</span></a></section><section style="--c:#e2762a"><h3>Data for public health</h3><a href="https://rchiips.org/nfhs/" target="_blank" rel="noopener">National Family Health Survey<span>NFHS reports and fact sheets</span></a><a href="https://data.who.int/" target="_blank" rel="noopener">WHO data<span>Global Health Observatory indicators</span></a><a href="https://www.icmr.gov.in/" target="_blank" rel="noopener">Indian Council of Medical Research<span>Reports, guidelines and research programmes</span></a></section></div>
+  <p class="note">Links open the publisher's own site. WizeLabs Health is not affiliated with these organisations.</p>
+ </div>
+</section>
+
+<style>
+.cal{background:var(--deep);color:#fff}
+.cal .lede{color:#cfe6ec}
+.cal a{color:#9fe0ef}
+.calg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:24px}
+@media(max-width:820px){.calg{grid-template-columns:minmax(0,1fr)}}
+.next{list-style:none;margin:0;padding:0}
+.next li{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.next .d{font:600 15px Lexend,sans-serif;white-space:nowrap}
+.next .d b{display:block;font-size:26px;line-height:1}
+.next .w{font-weight:600}
+.next .w small{display:block;font-weight:400;color:#bcdbe3;font-size:14px}
+.next .in{font-size:14px;white-space:nowrap;color:#bcdbe3}
+.next li.today .in{color:#ffd76a;font-weight:700}
+.live h3{margin-bottom:8px}
+.live a{display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.16);font-weight:600;text-decoration:none}
+.live a span{display:block;color:#bcdbe3;font-weight:400;font-size:14px}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.year{columns:3 15em;column-gap:28px;font-size:15px;margin-top:8px}
+.year p{margin:0 0 6px;break-inside:avoid}
+.year b{display:inline-block;min-width:5.6em;white-space:nowrap}
+</style>
+<section class="band cal" id="calendar">
+ <div class="wrap">
+  <h2>Public health now</h2>
+  <p class="lede">Upcoming health observances for awareness activities, teaching and IEC planning, and the official channels that report outbreaks and policy as they happen.</p>
+  <div class="calg">
+   <div>
+    <h3>Coming up</h3>
+    <ul class="next" id="next"></ul>
+    <details><summary>The full year of observances</summary><div class="year" id="year"></div></details>
+    <p class="note" style="color:#bcdbe3">Mostly WHO-designated global health days; days marked India are national observances. Each year's theme is announced on the <a href="https://www.who.int/campaigns" target="_blank" rel="noopener">WHO campaigns page</a> and by the Ministry of Health and Family Welfare.</p>
+   </div>
+   <div class="live">
+    <h3>Current events, from the source</h3>
+    <div id="live"><a href="https://www.who.int/emergencies/disease-outbreak-news" target="_blank" rel="noopener">WHO Disease Outbreak News<span>Confirmed outbreaks of international concern</span></a><a href="https://www.who.int/news" target="_blank" rel="noopener">WHO newsroom<span>Statements, reports and fact sheets</span></a><a href="https://idsp.mohfw.gov.in/" target="_blank" rel="noopener">Integrated Disease Surveillance Programme<span>Weekly outbreak reports for India</span></a><a href="https://ncdc.mohfw.gov.in/" target="_blank" rel="noopener">National Centre for Disease Control<span>Surveillance, advisories and guidelines</span></a><a href="https://mohfw.gov.in/" target="_blank" rel="noopener">Ministry of Health and Family Welfare<span>National programmes, orders and press releases</span></a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:24px}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}}
+.prin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+@media(max-width:520px){.prin{grid-template-columns:minmax(0,1fr)}}
+.prin div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.prin b{display:block;margin-bottom:4px}
+.prin p{margin:0;color:var(--soft);font-size:15px}
+.cite{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.cite p{margin:6px 0 12px;font-size:15px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--teal);background:transparent;color:var(--link);font:700 15px Figtree,sans-serif;cursor:pointer}
+.people p{margin:6px 0}
+</style>
+<section class="band" id="about">
+ <div class="wrap">
+  <h2>About the initiative</h2>
+  <div class="ab">
+   <div>
+    <p class="lede" style="margin-top:0">Each WizeLabs tool answers a question that students and researchers meet again and again: how many participants do I need, which test should I use, how do I classify this family. The answers use published methods, with worked steps and references, and every tool is free. WizeLabs Health is run on a not-for-profit basis: nothing is sold, and no user data are collected for profit.</p>
+    <div class="prin">
+     <div><b>Free, always</b><p>No subscriptions, paid tiers or advertisements.</p></div>
+     <div><b>Privacy by design</b><p>Research and personal data stay on your device or in your own Google account. Only comments you choose to send reach the tool's board.</p></div>
+     <div><b>Evidence first</b><p>Formulas and cut-offs come from peer-reviewed literature and national guidelines, cited in each tool.</p></div>
+     <div><b>Built for India</b><p>ICMR, NMC and national programme standards, Indian food tables, and Tamil where it helps.</p></div>
+    </div>
+   </div>
+   <div>
+    <div class="people">
+     <h3>Created and compiled by</h3>
+     <p><b>Dr Surendran Venkataraman</b> and <b>Dr Angusubalakshmi Rajasivachalam</b>, Puducherry, India.</p>
+     <p>Questions, corrections and suggestions: <a href="mailto:doctsuren@gmail.com">doctsuren@gmail.com</a> (doctsuren@gmail.com). Each tool also has its own feedback and discussion board.</p>
+    </div>
+    <div class="cite" style="margin-top:18px">
+     <h3>How to cite this site</h3>
+     <p id="cite"></p>
+     <button class="copy" id="copyBtn" type="button">Copy citation</button>
+     <p class="note" style="margin:10px 0 0">To cite a single tool, use the citation given on that tool's About page.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{background:var(--deep);color:#cfe6ec;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+@media(max-width:700px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.foot a{color:#fff}
+.foot ul{list-style:none;margin:8px 0 0;padding:0;columns:2 9em}
+.foot li{padding:4px 0}
+.foot p{margin:6px 0}
+</style>
+<footer class="band foot">
+ <div class="wrap">
+  <div>
+   <p style="font:600 18px Lexend,sans-serif;color:#fff">WizeLabs Health</p>
+   <p>A not-for-profit initiative for researchers, students and public health professionals.</p>
+   <p>The tools support learning, research planning and professional practice. They do not replace clinical judgement, a statistician's review or an ethics committee's decision.</p>
+   <p>© 2026 Dr Surendran Venkataraman and Dr Angusubalakshmi Rajasivachalam. All rights reserved.</p>
+  </div>
+  <div>
+   <b style="color:#fff">The WizeLabs tools</b>
+   <ul id="flist"><li><a href="https://docsuren.github.io/samplewize/" target="_blank" rel="noopener">Samplewize</a></li><li><a href="https://docsuren.github.io/quizwize/" target="_blank" rel="noopener">Quizwize</a></li><li><a href="https://docsuren.github.io/statwize/" target="_blank" rel="noopener">Statwize</a></li><li><a href="https://docsuren.github.io/qualwize/" target="_blank" rel="noopener">Qualwize</a></li><li><a href="https://docsuren.github.io/phc-essentials/" target="_blank" rel="noopener">PHC Essentials</a></li><li><a href="https://docsuren.github.io/nutriwize/" target="_blank" rel="noopener">Nutriwize</a></li><li><a href="https://docsuren.github.io/oscewize/" target="_blank" rel="noopener">OSCEwize</a></li><li><a href="https://docsuren.github.io/financewize/" target="_blank" rel="noopener">Financewize</a></li></ul>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const T=[
+ {id:'samplewize',n:'Samplewize',c:'#2a9758',st:'Plan the study',tag:'Sample size for medical research',aud:['res','pg','fac'],u:'https://docsuren.github.io/samplewize/',g:'M8 22h16M10 22V12M16 22V7M22 22V15',
+  f:['32 study designs and 111 calculation methods, each with its published source','Adjusts for finite population, design effect, non-compliance and loss to follow-up','Writes a referenced sample size paragraph and protocol section as Word and PDF files','Power analysis, sampling and randomisation tools, and 205 referenced definitions'],k:'power sampling randomisation protocol'},
+ {id:'quizwize',n:'Quizwize',c:'#6b4fbb',st:'Collect and examine',tag:'Surveys, quizzes and exams',aud:['fac','res','pg'],u:'https://docsuren.github.io/quizwize/',g:'M12 12a4 4 0 1 1 5.5 3.7c-1 .5-1.5 1.2-1.5 2.3M16 23v.2',
+  f:['Surveys, quizzes and exams with 29 question types, including Likert grids, match-the-following, assertion–reason and image spotters','Responses saved in your own Google Sheet, with exams for 500 to 1,000 candidates, time limits and negative marking','Item analysis: difficulty, discrimination, distractor analysis, and KR-20 or alpha','Live classroom quizzes with a PIN, QR code and leaderboard, and a second language such as Tamil for each item'],k:'survey questionnaire form exam mcq quiz kahoot google forms item analysis kap live'},
+ {id:'statwize',n:'Statwize',c:'#0b6e8a',st:'Analyse the data',tag:'Statistics for medical research',aud:['res','pg','fac'],u:'https://docsuren.github.io/statwize/',g:'M6 24c4-14 7-16 10-16s6 2 10 16M6 24h20',
+  f:['Chooses the right test, checks its assumptions and reports it in publishable form','A jamovi-style workspace: open CSV or Excel files, run 47 analyses in 11 menus, draw 20 chart types','Data-entry forms in the style of Epicollect5, linked to an analysis plan','Results checked against SciPy, statsmodels, lifelines and pingouin'],k:'regression anova chi-square meta-analysis survival cox logistic t-test'},
+ {id:'qualwize',n:'Qualwize',c:'#b8457a',st:'Interpret meaning',tag:'Qualitative data analysis',aud:['res','pg','fac'],u:'https://docsuren.github.io/qualwize/',g:'M7 9h18v11H14l-5 4v-4H7z',
+  f:['Code interview and focus-group transcripts, photos, audio and video','Codebook, themes and queries, with Word reports that follow COREQ','Free listing and pile sorting built in','Optional built-in AI assistant; works offline after the first visit'],k:'transcript coding themes interview focus group free listing pile sort nvivo'},
+ {id:'phc',n:'PHC Essentials',c:'#cf3d2e',st:'Work in the field',tag:'Public health calculators: The Essentials',aud:['ug','hp','pg'],u:'https://docsuren.github.io/phc-essentials/',g:'M9 6h14v20H9zM12 10h8M12 15h2M18 15h2M12 20h2M18 20h2',
+  f:['Socio-economic class by the modified Kuppuswamy and B. G. Prasad scales, updated with CPI-IW','BMI and waist by WHO, Asia-Pacific and Indian 2025 criteria','Child growth Z-scores by WHO standards, and functional scales such as the Barthel Index','Each result with its formula, worked steps, interpretation and references'],k:'kuppuswamy prasad ses bmi z-score growth barthel calculator'},
+ {id:'nutriwize',n:'Nutriwize',c:'#d9a92b',dark:1,st:'Assess nutrition',tag:'Nutrition assessment and diet planning',aud:['hp','res'],u:'https://docsuren.github.io/nutriwize/',g:'M16 25c-6 0-9-5-9-10 0-4 3-6 6-6 1.5 0 2.5.5 3 1 .5-.5 1.5-1 3-1 3 0 6 2 6 6 0 5-3 10-9 10zM16 10c0-3 2-5 4-5',
+  f:['Calories and nutrients of Tamil, South Indian and Indian foods, from IFCT 2017, INDB and USDA','Energy, protein and nutrient requirements by ICMR-NIN 2020','24-hour intake assessment against each person\'s target','7-day diet charts for life stages and conditions such as diabetes, TB, CKD and anaemia, with Tamil meal plans'],k:'calorie diet chart food rda icmr nin tamil meal plan'},
+ {id:'oscewize',n:'OSCEwize',c:'#16426F',st:'Teach and assess',tag:'OSCE and OSPE stations in Community Medicine',aud:['ug','pg','fac'],u:'https://docsuren.github.io/oscewize/',g:'M10 7h12v19H10zM13 12l2 2 4-4M13 19h6M13 22h4',
+  f:['222 OSCE and OSPE stations for MBBS and MD Community Medicine','Aligned to the NMC competency-based curricula','Step-by-step marking checklists and how-to notes','Calculators, practice datasets, definitions and a mock circuit timer'],k:'osce ospe exam station checklist cbme mbbs md viva'},
+ {id:'financewize',n:'Financewize',c:'#e2762a',st:'Beyond research',tag:'Family income and expense tracker',aud:['all'],u:'https://docsuren.github.io/financewize/',g:'M6 11h20v13H6zM6 15h20M20 19h3M10 8h12',
+  f:['Track income and spending for several family members and income sources','Ready-made and custom categories, with monthly and yearly patterns','A built-in assistant that needs no outside connection','Money data stay only on your device; notes on government-backed savings schemes with official links'],k:'budget expense money family savings'}
+];
+const A=[['any','All tools'],['res','Researchers and PhD scholars'],['pg','Postgraduates'],['ug','MBBS students'],['fac','Faculty and examiners'],['hp','Health professionals']];
+const AN={res:'Researchers',pg:'Postgraduates',ug:'MBBS students',fac:'Faculty',hp:'Health professionals',all:'Everyone'};
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const byId=Object.fromEntries(T.map(t=>[t.id,t]));
+let aud='any';
+const audBox=document.getElementById('aud'),grid=document.getElementById('grid'),q=document.getElementById('q');
+audBox.innerHTML=A.map(a=>`<button class="chip" type="button" data-a="${a[0]}" aria-pressed="${a[0]==='any'}">${a[1]}</button>`).join('');
+function cards(){
+ const s=q.value.trim().toLowerCase();
+ const list=T.filter(t=>(aud==='any'||t.aud.includes(aud)||t.aud.includes('all'))&&(!s||(t.n+' '+t.tag+' '+t.f.join(' ')+' '+t.k).toLowerCase().includes(s)));
+ grid.innerHTML=list.length?list.map(t=>`<article class="tool" id="t-${t.id}" style="--c:${t.c}">
+  <div class="thead"><span class="dot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="${t.g}" fill="none" stroke="${t.dark?'#1d1600':'#fff'}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div class="stage">${t.st}</div><h3>${t.n}</h3></div></div>
+  <p class="tag">${t.tag}</p>
+  <ul>${t.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <div class="aud">${t.aud.map(a=>`<span>${AN[a]}</span>`).join('')}</div>
+  <div class="open"><small>Website and Android app</small><a class="go${t.dark?' dark':''}" href="${t.u}" target="_blank" rel="noopener">Open ${t.n}</a></div>
+ </article>`).join(''):`<p class="empty">No tool matches "${esc(q.value)}". Try a broader word, or browse all tools.</p>`;
+}
+audBox.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;aud=b.dataset.a;audBox.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));cards();});
+q.addEventListener('input',cards);
+cards();
+
+const K=[['Calculate the sample size for my protocol','samplewize'],['Plan sampling or make a randomisation list','samplewize'],['Run a survey or KAP questionnaire online','quizwize'],['Hold a timed MCQ exam or a live class quiz','quizwize'],['Choose and run the right statistical test','statwize'],['Build a data-entry form for my study','statwize'],['Run a regression, survival or meta-analysis','statwize'],['Code interview or focus-group transcripts','qualwize'],['Do free listing or pile sorting','qualwize'],['Find a family\'s socio-economic class','phc'],['Classify BMI or a child\'s growth','phc'],['Estimate calories and prepare a diet chart','nutriwize'],['Prepare for, or set, an OSCE or OSPE','oscewize'],['Keep the household budget','financewize']];
+document.getElementById('tlist').innerHTML=K.map(k=>{const t=byId[k[1]];return `<a href="#t-${t.id}" data-t="${t.id}" style="--c:${t.c}"><span>${esc(k[0])}</span><em><i></i>${t.n}</em></a>`}).join('');
+document.getElementById('tlist').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(aud!=='any'||q.value){aud='any';q.value='';audBox.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.a==='any'));cards();}});
+
+const R=[
+ ['Write and report','#0b6e8a',[['EQUATOR Network','Library of reporting guidelines','https://www.equator-network.org/'],['Reporting guidelines by study type','CONSORT, STROBE, PRISMA, STARD, COREQ and more','https://www.equator-network.org/reporting-guidelines/'],['ICMJE Recommendations','Authorship, conduct and publication standards','https://www.icmje.org/recommendations/']]],
+ ['Ethics and registration','#cf3d2e',[['ICMR Bioethics Unit','National Ethical Guidelines for Biomedical and Health Research, 2017','https://ethics.ncdirindia.org/'],['Clinical Trials Registry – India','Prospective registration of trials','https://ctri.nic.in/'],['National Medical Commission','Curricula, regulations and notices','https://www.nmc.org.in/']]],
+ ['Find the evidence','#2a9758',[['PubMed','Biomedical literature from the US National Library of Medicine','https://pubmed.ncbi.nlm.nih.gov/'],['Cochrane Library','Systematic reviews and trials','https://www.cochranelibrary.com/'],['Shodhganga','Indian theses and dissertations','https://shodhganga.inflibnet.ac.in/']]],
+ ['Data for public health','#e2762a',[['National Family Health Survey','NFHS reports and fact sheets','https://rchiips.org/nfhs/'],['WHO data','Global Health Observatory indicators','https://data.who.int/'],['Indian Council of Medical Research','Reports, guidelines and research programmes','https://www.icmr.gov.in/']]]
+];
+document.getElementById('res').innerHTML=R.map(g=>`<section style="--c:${g[1]}"><h3>${g[0]}</h3>${g[2].map(l=>`<a href="${l[2]}" target="_blank" rel="noopener">${esc(l[0])}<span>${esc(l[1])}</span></a>`).join('')}</section>`).join('');
+
+const L=[['WHO Disease Outbreak News','Confirmed outbreaks of international concern','https://www.who.int/emergencies/disease-outbreak-news'],['WHO newsroom','Statements, reports and fact sheets','https://www.who.int/news'],['Integrated Disease Surveillance Programme','Weekly outbreak reports for India','https://idsp.mohfw.gov.in/'],['National Centre for Disease Control','Surveillance, advisories and guidelines','https://ncdc.mohfw.gov.in/'],['Ministry of Health and Family Welfare','National programmes, orders and press releases','https://mohfw.gov.in/']];
+document.getElementById('live').innerHTML=L.map(l=>`<a href="${l[2]}" target="_blank" rel="noopener">${esc(l[0])}<span>${esc(l[1])}</span></a>`).join('');
+
+/* observances: [month(1-12), day | [nth, weekday 0=Sun], name, days long, india flag] */
+const O=[[1,30,'Anti-Leprosy Day and World NTD Day',1,1],[2,4,'World Cancer Day'],[2,10,'National Deworming Day',1,1],[3,3,'World Hearing Day'],[3,[2,4],'World Kidney Day'],[3,20,'World Oral Health Day'],[3,24,'World TB Day'],[4,7,'World Health Day'],[4,24,'World Immunization Week',7],[4,25,'World Malaria Day'],[5,5,'World Hand Hygiene Day'],[5,8,'World Thalassaemia Day'],[5,17,'World Hypertension Day'],[5,28,'Menstrual Hygiene Day'],[5,31,'World No Tobacco Day'],[6,5,'World Environment Day'],[6,14,'World Blood Donor Day'],[6,21,'International Day of Yoga'],[7,1,'National Doctors\' Day',1,1],[7,6,'World Zoonoses Day'],[7,11,'World Population Day'],[7,25,'World Drowning Prevention Day'],[7,28,'World Hepatitis Day'],[8,1,'World Breastfeeding Week',7],[8,10,'National Deworming Day',1,1],[8,20,'World Mosquito Day'],[9,1,'National Nutrition Week',7,1],[9,17,'World Patient Safety Day'],[9,28,'World Rabies Day'],[9,29,'World Heart Day'],[10,10,'World Mental Health Day'],[10,[2,4],'World Sight Day'],[10,15,'Global Handwashing Day'],[10,16,'World Food Day'],[10,24,'World Polio Day'],[10,29,'World Stroke Day'],[11,12,'World Pneumonia Day'],[11,14,'World Diabetes Day'],[11,18,'World AMR Awareness Week',7],[11,19,'World Toilet Day'],[12,1,'World AIDS Day'],[12,12,'Universal Health Coverage Day']];
+const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dateOf=(o,y)=>{if(Array.isArray(o[1])){const f=new Date(y,o[0]-1,1);const off=(o[1][1]-f.getDay()+7)%7;return new Date(y,o[0]-1,1+off+7*(o[1][0]-1));}return new Date(y,o[0]-1,o[1]);};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const ev=[];[0,1].forEach(k=>O.forEach(o=>{const s=dateOf(o,today.getFullYear()+k);const e=new Date(s);e.setDate(e.getDate()+(o[3]||1)-1);if(e>=today)ev.push({s,e,o});}));
+ev.sort((a,b)=>a.s-b.s);
+const dd=d=>Math.round((d-today)/864e5);
+document.getElementById('next').innerHTML=ev.slice(0,6).map(x=>{const n=dd(x.s),on=n<=0;const span=(x.o[3]||1)>1?`${x.s.getDate()}–${x.e.getDate()} ${MO[x.e.getMonth()]}`:'';
+ return `<li class="${on?'today':''}"><span class="d"><b>${x.s.getDate()}</b>${MO[x.s.getMonth()]} ${x.s.getFullYear()}</span><span class="w">${esc(x.o[2])}<small>${[span,x.o[4]?'India':'Global'].filter(Boolean).join(' · ')}</small></span><span class="in">${on?(n===0?'Today':'On now'):n===1?'Tomorrow':'in '+n+' days'}</span></li>`}).join('');
+const yr=today.getFullYear();
+document.getElementById('year').innerHTML=O.map(o=>{const s=dateOf(o,yr);return `<p><b>${s.getDate()} ${MO[s.getMonth()]}${(o[3]||1)>1?'+':''}</b>${esc(o[2])}${o[4]?' (India)':''}</p>`}).join('');
+
+const site='https://docsuren.github.io/';
+const cited=`${today.getFullYear()} ${MO[today.getMonth()]} ${today.getDate()}`;
+const C=`Venkataraman S, Rajasivachalam A. WizeLabs Health: free tools for medical research and public health [Internet]. Puducherry (India): WizeLabs Health; 2026 [cited ${cited}]. Available from: ${site}`;
+document.getElementById('cite').textContent=C;
+const cb=document.getElementById('copyBtn');
+cb.addEventListener('click',()=>{const done=()=>{cb.textContent='Copied';setTimeout(()=>cb.textContent='Copy citation',1800)};try{navigator.clipboard.writeText(C).then(done,()=>{cb.textContent='Select the text to copy'})}catch(e){cb.textContent='Select the text to copy'}});
+
+document.getElementById('flist').innerHTML=T.map(t=>`<li><a href="${t.u}" target="_blank" rel="noopener">${t.n}</a></li>`).join('');
+
+/* hero route map: the WizeLabs W, with eight stations */
+const svg=document.getElementById('routeSvg'),box=document.getElementById('route');
+/* where each station sits on the W: a vertex (label above or below) or partway along a stroke */
+const SP=[['v',0],['s',0,.5],['v',1],['s',1,.55],['v',2],['v',3],['s',3,.5],['v',4]];
+function draw(){
+ const W=box.clientWidth;if(!W)return;
+ const vert=W<820,n=T.length;let V,P;
+ const want=vert?(n*78)+'px':'';if(box.style.height!==want)box.style.height=want;
+ const H=box.clientHeight;
+ if(vert){const top=24,step=(H-48)/(n-1);P=T.map((t,i)=>[i%2?W*0.30:W*0.10+8,top+i*step]);V=P;}
+ else{const xl=W*0.06,xr=W*0.94,yt=H*0.20,yb=H*0.80,mid=H*0.42;
+  V=[[xl,yt],[xl+(xr-xl)*0.25,yb],[xl+(xr-xl)*0.5,mid],[xl+(xr-xl)*0.75,yb],[xr,yt]];
+  P=SP.slice(0,n).map(s=>s[0]==='v'?V[s[1]]:[V[s[1]][0]+(V[s[1]+1][0]-V[s[1]][0])*s[2],V[s[1]][1]+(V[s[1]+1][1]-V[s[1]][1])*s[2]]);}
+ const pts=V.map(p=>p.join(',')).join(' ');
+ let len=0;for(let i=1;i<V.length;i++)len+=Math.hypot(V[i][0]-V[i-1][0],V[i][1]-V[i-1][1]);
+ const st=T.map((t,i)=>{const [x,y]=P[i];let tx,ty,anc;
+  if(vert){tx=W*0.30+26;ty=y;anc='start';}
+  else{const s=SP[i];
+   if(s[0]==='s'){const down=V[s[1]+1][1]>V[s[1]][1];anc=down?'start':'end';tx=x+(down?34:-34);ty=y-12;}
+   else{const k=s[1],top=k===0||k===4||k===2;anc=k===0?'start':k===4?'end':'middle';tx=k===0?x-14:k===4?x+14:x;ty=top?y-40:y+40;}}
+  return `<a href="#t-${t.id}" aria-label="${t.n}: ${t.tag}"><circle class="n" cx="${x}" cy="${y}" r="${vert?13:16}" fill="${t.c}" stroke="#fff" stroke-width="4"/><text x="${tx}" y="${ty}" text-anchor="${anc}">${t.n}</text><text class="sub" x="${tx}" y="${ty+18}" text-anchor="${anc}">${t.st}</text></a>`;}).join('');
+ svg.innerHTML=`<polyline points="${pts}" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="${vert?16:22}" stroke-linecap="round" stroke-linejoin="round"/><polyline class="rail" style="--len:${Math.ceil(len)}" points="${pts}" fill="none" stroke="#fff" stroke-width="${vert?5:6}" stroke-linecap="round" stroke-linejoin="round"/>${st}`;
+}
+const ro=new ResizeObserver(draw);ro.observe(box);draw();
+}
+</script>
+</body>
+</html>
